@@ -1,0 +1,14 @@
+{
+  "name": "claude-tools",
+  "owner": {
+    "name": "Duvan Caballero",
+    "url": "https://github.com/duvanncaballero"
+  },
+  "plugins": [
+    {
+      "name": "claude-tools",
+      "source": "./plugins/claude-tools",
+      "description": "Comandos y skills compartidos para proyectos Node/TypeScript: actualización de dependencias, etc."
+    }
+  ]
+}

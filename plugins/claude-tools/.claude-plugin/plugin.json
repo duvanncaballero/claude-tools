@@ -1,0 +1,8 @@
+{
+  "name": "claude-tools",
+  "description": "Comandos y skills compartidos para proyectos Node/TypeScript.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Duvan Caballero"
+  }
+}
